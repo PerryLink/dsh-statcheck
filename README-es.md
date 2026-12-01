@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-statcheck-hero-en-dark.webp">
-  <img src="docs/assets/dsh-statcheck-hero-en-light.webp" width="100%" alt="dsh-statcheck: una frase de manuscrito que reporta t(28) = 2.048 con p = .010, donde el p recalculado es .0500 y el hallazgo es inconsistente; F(2, 27) = 3.354 con p = .050 es consistente; a la derecha se muestran los intervalos de caracteres exactos y el id de evidencia REP v1">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-statcheck/main/docs/assets/dsh-statcheck-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-statcheck/main/docs/assets/dsh-statcheck-hero-en-light.webp" width="100%" alt="dsh-statcheck: una frase de manuscrito que reporta t(28) = 2.048 con p = .010, donde el p recalculado es .0500 y el hallazgo es inconsistente; F(2, 27) = 3.354 con p = .050 es consistente; a la derecha se muestran los intervalos de caracteres exactos y el id de evidencia REP v1">
 </picture>
 
 # dsh-statcheck
@@ -29,8 +29,8 @@
 - Emite Markdown y **SARIF 2.1.0**, y registra el texto analizado como un elemento de evidencia REP v1 cuyas comprobaciones son los hallazgos.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-statcheck-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-statcheck-flow-v5-light.svg" width="100%" alt="dsh-statcheck estructura: un informe de estilo APA se analiza en estadísticas y valores p reportados, el p se recalcula a partir de la estadística, cada informe se juzga consistente o inconsistente con un intervalo de caracteres exacto, y los hallazgos se convierten en un resumen, un elemento de evidencia REP v1 y salida Markdown/SARIF; las etiquetas del diagrama son los nombres reales de herramientas, comprobaciones e incidencias">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-statcheck/main/docs/assets/dsh-statcheck-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-statcheck/main/docs/assets/dsh-statcheck-flow-v5-light.svg" width="100%" alt="dsh-statcheck estructura: un informe de estilo APA se analiza en estadísticas y valores p reportados, el p se recalcula a partir de la estadística, cada informe se juzga consistente o inconsistente con un intervalo de caracteres exacto, y los hallazgos se convierten en un resumen, un elemento de evidencia REP v1 y salida Markdown/SARIF; las etiquetas del diagrama son los nombres reales de herramientas, comprobaciones e incidencias">
 </picture>
 
 *Estructura: analizar → recalcular → juzgar; `findings[]` y `summary` son las dos salidas, y `stat_report` las renderiza como Markdown y SARIF 2.1.0. Las etiquetas de token dentro del diagrama son los nombres reales de herramientas, comprobaciones e incidencias, así que la misma imagen sirve para los cinco idiomas.*
@@ -97,7 +97,7 @@ El `0.001` extra absorbe el hecho de que la estadística en sí suele reportarse
 
 ## Evaluación
 
-![dsh-statcheck benchmark: una ejecución real sobre 30 casos de estadística congelados — precision, recall y F1 de inconsistencia valen 1, la tasa de falsos positivos en muestras limpias es 0 y la exactitud global es 1](docs/assets/dsh-statcheck-demo.gif)
+![dsh-statcheck benchmark: una ejecución real sobre 30 casos de estadística congelados — precision, recall y F1 de inconsistencia valen 1, la tasa de falsos positivos en muestras limpias es 0 y la exactitud global es 1](https://raw.githubusercontent.com/PerryLink/dsh-statcheck/main/docs/assets/dsh-statcheck-demo.gif)
 
 *Animado: la salida real por stdout del adaptador de benchmark sobre los 30 casos de estadística congelados (`node bench/run-stats.mjs` con `BENCH_DIR` apuntando al checkout congelado de `dsh-research-bench`, sin red; reejecutado el 2026-11-21). Las puntuaciones perfectas describen solo estos casos construidos alrededor de valores críticos — la advertencia de alcance de abajo sigue aplicando.*
 

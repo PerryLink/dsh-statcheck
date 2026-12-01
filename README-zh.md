@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-statcheck-hero-zh-dark.webp">
-  <img src="docs/assets/dsh-statcheck-hero-zh-light.webp" width="100%" alt="dsh-statcheck 配图：稿件里报告 t(28) = 2.048，p = .010，重算 p 为 .0500，因此判为 inconsistent；同一段里 F(2, 27) = 3.354，p = .050 判为 consistent；右侧是精确字符区间与 REP v1 证据编号">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-statcheck/main/docs/assets/dsh-statcheck-hero-zh-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-statcheck/main/docs/assets/dsh-statcheck-hero-zh-light.webp" width="100%" alt="dsh-statcheck 配图：稿件里报告 t(28) = 2.048，p = .010，重算 p 为 .0500，因此判为 inconsistent；同一段里 F(2, 27) = 3.354，p = .050 判为 consistent；右侧是精确字符区间与 REP v1 证据编号">
 </picture>
 
 # dsh-statcheck
@@ -29,8 +29,8 @@
 - 输出 Markdown 与 **SARIF 2.1.0**，并把被分析的文本注册为一条 REP v1 证据，其检查项就是这些 findings。
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-statcheck-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-statcheck-flow-v5-light.svg" width="100%" alt="dsh-statcheck 结构图：APA 风格的报告被解析为统计量与报告 p 值，由统计量重算 p，再逐条判定 consistent / inconsistent 并给出精确字符区间；findings 汇总为 summary、一条 REP v1 证据，以及 Markdown/SARIF 输出；图内标签就是真实的工具名、检查名与 issue code">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-statcheck/main/docs/assets/dsh-statcheck-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-statcheck/main/docs/assets/dsh-statcheck-flow-v5-light.svg" width="100%" alt="dsh-statcheck 结构图：APA 风格的报告被解析为统计量与报告 p 值，由统计量重算 p，再逐条判定 consistent / inconsistent 并给出精确字符区间；findings 汇总为 summary、一条 REP v1 证据，以及 Markdown/SARIF 输出；图内标签就是真实的工具名、检查名与 issue code">
 </picture>
 
 *结构：解析 → 重算 → 判定；`findings[]` 与 `summary` 是两条输出，`stat_report` 把它们渲染成 Markdown 与 SARIF 2.1.0。图内只有工具名、检查名与 issue code，五语共用同一张结构图。*
@@ -97,7 +97,7 @@ t/r/z 为双尾，F/χ² 为上尾。`p` 使用与 `stat_check` 相同的舍入�
 
 ## 评测
 
-![dsh-statcheck 基准评测：30 条冻结统计用例的真实运行 —— 不一致 precision / recall / F1 均为 1，干净样本误报率为 0，整案完全一致率为 1](docs/assets/dsh-statcheck-demo.gif)
+![dsh-statcheck 基准评测：30 条冻结统计用例的真实运行 —— 不一致 precision / recall / F1 均为 1，干净样本误报率为 0，整案完全一致率为 1](https://raw.githubusercontent.com/PerryLink/dsh-statcheck/main/docs/assets/dsh-statcheck-demo.gif)
 
 *动图是基准适配器的真实 stdout：30 条冻结统计用例（`node bench/run-stats.mjs`，`BENCH_DIR` 指向冻结的 `dsh-research-bench` 检出，不联网；2026-11-21 复跑）。满分只描述这些构造好的临界值用例 —— 下面的范围警告依然适用。*
 

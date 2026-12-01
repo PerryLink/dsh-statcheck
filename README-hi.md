@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-statcheck-hero-en-dark.webp">
-  <img src="docs/assets/dsh-statcheck-hero-en-light.webp" width="100%" alt="dsh-statcheck: एक पांडुलिपि का वाक्य जो t(28) = 2.048 को p = .010 पर बताता है, जहाँ दोबारा गणना किया गया p = .0500 है और निष्कर्ष inconsistent है; F(2, 27) = 3.354 p = .050 पर consistent है; दाईं ओर सटीक अक्षर-सीमाएँ और REP v1 साक्ष्य आईडी दिखाई देती है">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-statcheck/main/docs/assets/dsh-statcheck-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-statcheck/main/docs/assets/dsh-statcheck-hero-en-light.webp" width="100%" alt="dsh-statcheck: एक पांडुलिपि का वाक्य जो t(28) = 2.048 को p = .010 पर बताता है, जहाँ दोबारा गणना किया गया p = .0500 है और निष्कर्ष inconsistent है; F(2, 27) = 3.354 p = .050 पर consistent है; दाईं ओर सटीक अक्षर-सीमाएँ और REP v1 साक्ष्य आईडी दिखाई देती है">
 </picture>
 
 # dsh-statcheck
@@ -29,8 +29,8 @@
 - Markdown और **SARIF 2.1.0** देता है, और विश्लेषित पाठ को REP v1 साक्ष्य आइटम के रूप में दर्ज करता है जिसकी जाँचें वही निष्कर्ष होती हैं।
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-statcheck-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-statcheck-flow-v5-light.svg" width="100%" alt="dsh-statcheck संरचना: APA शैली की रिपोर्ट को सांख्यिकियों और बताए गए p मानों में पढ़ा जाता है, सांख्यिकी से p दोबारा निकाला जाता है, हर रिपोर्ट को सटीक अक्षर-सीमा के साथ consistent या inconsistent आँका जाता है, और निष्कर्ष एक सारांश, एक REP v1 साक्ष्य आइटम तथा Markdown/SARIF आउटपुट बनते हैं; आरेख के लेबल असली टूल, जाँच और issue नाम हैं">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-statcheck/main/docs/assets/dsh-statcheck-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-statcheck/main/docs/assets/dsh-statcheck-flow-v5-light.svg" width="100%" alt="dsh-statcheck संरचना: APA शैली की रिपोर्ट को सांख्यिकियों और बताए गए p मानों में पढ़ा जाता है, सांख्यिकी से p दोबारा निकाला जाता है, हर रिपोर्ट को सटीक अक्षर-सीमा के साथ consistent या inconsistent आँका जाता है, और निष्कर्ष एक सारांश, एक REP v1 साक्ष्य आइटम तथा Markdown/SARIF आउटपुट बनते हैं; आरेख के लेबल असली टूल, जाँच और issue नाम हैं">
 </picture>
 
 *संरचना: पढ़ना → दोबारा गिनना → आँकना; `findings[]` और `summary` दो आउटपुट हैं, और `stat_report` उन्हें Markdown तथा SARIF 2.1.0 में प्रस्तुत करता है। आरेख के टोकन लेबल असली टूल, जाँच और issue नाम हैं, इसलिए वही चित्र पाँचों भाषाओं के लिए काम करता है।*
@@ -97,7 +97,7 @@ t/r/z दो-पुच्छीय हैं; F/χ² ऊपरी-पुच्�
 
 ## मूल्यांकन
 
-![dsh-statcheck बेंचमार्क: 30 जमे हुए सांख्यिकी मामलों पर असली रन — inconsistency precision, recall और F1 तीनों 1 हैं, स्वच्छ नमूनों में झूठी-सकारात्मक दर 0 है और समग्र सटीकता 1 है](docs/assets/dsh-statcheck-demo.gif)
+![dsh-statcheck बेंचमार्क: 30 जमे हुए सांख्यिकी मामलों पर असली रन — inconsistency precision, recall और F1 तीनों 1 हैं, स्वच्छ नमूनों में झूठी-सकारात्मक दर 0 है और समग्र सटीकता 1 है](https://raw.githubusercontent.com/PerryLink/dsh-statcheck/main/docs/assets/dsh-statcheck-demo.gif)
 
 *एनिमेटेड: 30 जमे हुए सांख्यिकी मामलों पर बेंचमार्क एडाप्टर का असली stdout (`node bench/run-stats.mjs`, `BENCH_DIR` जमे हुए `dsh-research-bench` चेकआउट की ओर इंगित; कोई नेटवर्क नहीं; 2026-11-21 को दोबारा चलाया गया)। ये पूर्ण अंक केवल इन कृत्रिम क्रिटिकल-वैल्यू मामलों का वर्णन करते हैं — नीचे दी गई दायरा-चेतावनी अभी भी लागू है।*
 
