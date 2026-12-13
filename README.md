@@ -7,7 +7,7 @@
 
 # dsh-statcheck
 
-当前版本 `0.1.8`。
+当前版本 `0.1.9`。
 
 **Recompute the statistics a manuscript reports — and flag the ones that do not add up.**
 
@@ -100,6 +100,8 @@ The extra `0.001` absorbs the fact that the statistic itself is often reported r
 ## Evaluation
 
 ![dsh-statcheck benchmark: a real run over 30 frozen statistics cases — inconsistent precision, recall and F1 are 1, the clean false-positive rate is 0, and exact accuracy is 1](https://raw.githubusercontent.com/PerryLink/dsh-statcheck/main/docs/assets/dsh-statcheck-demo.gif)
+
+*Illustrative mockup — frames rendered from the real command output; not a screenshot.*
 
 *Animated: the benchmark adapter's real stdout over the 30 frozen statistics cases (`node bench/run-stats.mjs` with `BENCH_DIR` pointing at the frozen `dsh-research-bench` checkout, no network; re-run 2026-11-21). The perfect scores describe these constructed critical-value cases only — the scope warning below still applies.*
 

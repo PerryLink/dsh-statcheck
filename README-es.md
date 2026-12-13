@@ -97,7 +97,7 @@ El `0.001` extra absorbe el hecho de que la estadística en sí suele reportarse
 
 ## Evaluación
 
-![dsh-statcheck benchmark: una ejecución real sobre 30 casos de estadística congelados — precision, recall y F1 de inconsistencia valen 1, la tasa de falsos positivos en muestras limpias es 0 y la exactitud global es 1](https://raw.githubusercontent.com/PerryLink/dsh-statcheck/main/docs/assets/dsh-statcheck-demo.gif)
+![dsh-statcheck benchmark: una mockup ilustrativo (salida real renderizada) sobre 30 casos de estadística congelados — precision, recall y F1 de inconsistencia valen 1, la tasa de falsos positivos en muestras limpias es 0 y la exactitud global es 1](https://raw.githubusercontent.com/PerryLink/dsh-statcheck/main/docs/assets/dsh-statcheck-demo.gif)
 
 *Animado: la salida real por stdout del adaptador de benchmark sobre los 30 casos de estadística congelados (`node bench/run-stats.mjs` con `BENCH_DIR` apuntando al checkout congelado de `dsh-research-bench`, sin red; reejecutado el 2026-11-21). Las puntuaciones perfectas describen solo estos casos construidos alrededor de valores críticos — la advertencia de alcance de abajo sigue aplicando.*
 

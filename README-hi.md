@@ -97,7 +97,7 @@ t/r/z दो-पुच्छीय हैं; F/χ² ऊपरी-पुच्�
 
 ## मूल्यांकन
 
-![dsh-statcheck बेंचमार्क: 30 जमे हुए सांख्यिकी मामलों पर असली रन — inconsistency precision, recall और F1 तीनों 1 हैं, स्वच्छ नमूनों में झूठी-सकारात्मक दर 0 है और समग्र सटीकता 1 है](https://raw.githubusercontent.com/PerryLink/dsh-statcheck/main/docs/assets/dsh-statcheck-demo.gif)
+![dsh-statcheck बेंचमार्क: 30 जमे हुए सांख्यिकी मामलों पर इलस्ट्रेटिव मॉकअप — inconsistency precision, recall और F1 तीनों 1 हैं, स्वच्छ नमूनों में झूठी-सकारात्मक दर 0 है और समग्र सटीकता 1 है](https://raw.githubusercontent.com/PerryLink/dsh-statcheck/main/docs/assets/dsh-statcheck-demo.gif)
 
 *एनिमेटेड: 30 जमे हुए सांख्यिकी मामलों पर बेंचमार्क एडाप्टर का असली stdout (`node bench/run-stats.mjs`, `BENCH_DIR` जमे हुए `dsh-research-bench` चेकआउट की ओर इंगित; कोई नेटवर्क नहीं; 2026-11-21 को दोबारा चलाया गया)। ये पूर्ण अंक केवल इन कृत्रिम क्रिटिकल-वैल्यू मामलों का वर्णन करते हैं — नीचे दी गई दायरा-चेतावनी अभी भी लागू है।*
 

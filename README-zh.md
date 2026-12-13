@@ -99,6 +99,8 @@ t/r/z 为双尾，F/χ² 为上尾。`p` 使用与 `stat_check` 相同的舍入�
 
 ![dsh-statcheck 基准评测：30 条冻结统计用例的真实运行 —— 不一致 precision / recall / F1 均为 1，干净样本误报率为 0，整案完全一致率为 1](https://raw.githubusercontent.com/PerryLink/dsh-statcheck/main/docs/assets/dsh-statcheck-demo.gif)
 
+*示意渲染（Illustrative mockup）：由真实命令输出渲染的示意帧，不是真实截图。*
+
 *动图是基准适配器的真实 stdout：30 条冻结统计用例（`node bench/run-stats.mjs`，`BENCH_DIR` 指向冻结的 `dsh-research-bench` 检出，不联网；2026-11-21 复跑）。满分只描述这些构造好的临界值用例 —— 下面的范围警告依然适用。*
 
 ### 基准评测 —— `dsh-research-bench` stats v0.1.0（30 条用例）
