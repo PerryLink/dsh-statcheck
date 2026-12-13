@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [0.1.11] - 2026-12-13
+
+### Changed
+
+- Docs: the five-language README hero is now a **real tool-result-card screenshot** instead of an illustrative banner — `docs/assets/dsh-statcheck-tool-card-2026-12-13.png`, captured with Playwright from the live DeepSeek Harness `dsh-v0.3.0-rc.1` Web UI rendering a fixture session whose tool result is this plugin's genuine `stat_check` output on a constructed APA-style results paragraph (4 statistics: 2 consistent, 2 inconsistent; each inconsistent report carries the reported p, the recomputed p 0.0500 / 0.0406, the exact character range and the REP evidence id). The same turn renders the Markdown/SARIF report with `stat_report`. `capture.json` / `screenshots.json` (new) record the capture as `real: true` together with the session fixture, generation command, selectors, assertions, sha256 and how the input was constructed (`input_constructed: true`). README version line synced to 0.1.11; `src/version.ts` bumped with `package.json`. Generated banner/flow/demo images stay in docs/assets as illustrative mockups. No code/API change.
+
 ## [0.1.10] - 2026-12-13
 
 ### Changed

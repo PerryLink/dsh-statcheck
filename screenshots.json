@@ -1,0 +1,47 @@
+[
+  {
+    "path": "docs/assets/dsh-statcheck-hero-en-light.webp",
+    "kind": "hero",
+    "alt": "dsh-statcheck generated hero banner (English, light)",
+    "caption": "Illustrative mockup: generated hero banner retained for external links; the README hero is now the real tool-result-card screenshot.",
+    "illustrative": true
+  },
+  {
+    "path": "docs/assets/dsh-statcheck-hero-zh-light.webp",
+    "kind": "hero",
+    "alt": "dsh-statcheck generated hero banner (Chinese, light)",
+    "caption": "Illustrative mockup: generated hero banner retained for external links; the README hero is now the real tool-result-card screenshot.",
+    "illustrative": true
+  },
+  {
+    "path": "docs/assets/dsh-statcheck-demo.gif",
+    "kind": "demo",
+    "alt": "Animated dsh-statcheck terminal session",
+    "caption": "Illustrative mockup: generated demo frames retained for external links.",
+    "illustrative": true
+  },
+  {
+    "path": "docs/assets/dsh-statcheck-tool-card-2026-12-13.png",
+    "kind": "tool-result-card",
+    "alt": "dsh-statcheck real tool-result card: the stat_check call expanded in the DeepSeek Harness Web UI, showing its input arguments and the tool's genuine the real recomputation (4 statistics: 2 consistent, 2 inconsistent, each with the reported value, the recomputed p=0.0500 / 0.0406, the exact character range and the evidence id) plus the Markdown/SARIF report from the same turn",
+    "caption": "Real screenshot (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): the Web UI rendering of the <code>stat_check</code> tool result \u2014 the input is a results paragraph constructed from the README's documented APA report forms (one t / F / r / \u03c7\u00b2 each; two of the reported p values are deliberately off for their statistic) and the output is the tool's genuine the real recomputation (4 statistics: 2 consistent, 2 inconsistent, each with the reported value, the recomputed p=0.0500 / 0.0406, the exact character range and the evidence id) plus the Markdown/SARIF report from the same turn. The session is a fixture built from the real tool output and loaded by the host, not a mockup.",
+    "real": true,
+    "input_constructed": true,
+    "dsh_version": "dsh-v0.3.0-rc.1",
+    "captured_at": "2026-12-13T14:21:01.229Z",
+    "viewport": "1440x900",
+    "session_fixture": "00-live/fleet-2026-12-13/assets/toolview-capture/fixtures-aa/toolview-statcheck-20261213/session.v4.jsonl",
+    "session_id": "toolview-statcheck-20261213",
+    "generation_command": "DSH_HOME=<isolated> dsh web --no-open --port <p>  # then node fixtures-aa/scripts/capture-real.mjs <token-url-file> toolview-statcheck-20261213 stat_check docs/assets/dsh-statcheck-tool-card-2026-12-13.png capture-facts.json",
+    "input_construction": "input_constructed: true. This repo ships no samples, so the results paragraph is the smallest legal input built from the APA report forms the README documents (t, F, r, chi-square with nearby reported p values); two reported p values are set so the real recomputation flags them. The output is the tools' genuine output.render() text; no finding text is hand-written.",
+    "selectors": {
+      "tool_card": "[data-tool=\"stat_check\"]",
+      "card_state_ok": "[data-tool=\"stat_check\"][data-state=\"ok\"]",
+      "expand_turn_process": "button[data-turn-process]",
+      "expand_tool_group": "button[data-process-activity]",
+      "expand_card": "[data-tool=\"stat_check\"] [data-disclosure-row]"
+    },
+    "image_sha256": "776baea88ca3f072169a1d2d3c2271759a6b1c33a2fb9efc6b6e476d8b3489d4",
+    "image_bytes": 126840
+  }
+]

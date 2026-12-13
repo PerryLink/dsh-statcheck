@@ -1,13 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-statcheck/main/docs/assets/dsh-statcheck-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-statcheck/main/docs/assets/dsh-statcheck-hero-en-light.webp" width="100%" alt="dsh-statcheck: a manuscript sentence reporting t(28) = 2.048 at p = .010, where the recomputed p is .0500 so the finding is inconsistent; F(2, 27) = 3.354 at p = .050 is consistent; the exact character ranges and the REP v1 evidence id are shown on the right">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-statcheck/main/docs/assets/dsh-statcheck-tool-card-2026-12-13.png" width="100%" alt="dsh-statcheck real tool-result card: the stat_check call expanded in the DeepSeek Harness Web UI, showing its input arguments and the tool's genuine recomputation (4 statistics: 2 consistent, 2 inconsistent, each with the reported value, the recomputed p=0.0500 / 0.0406, the exact character range and the evidence id) plus the Markdown/SARIF report from the same turn">
+
+<sub>Real screenshot (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): the Web UI rendering of the <code>stat_check</code> tool result — the input is a results paragraph constructed from the README's documented APA report forms (one t / F / r / χ² each; two of the reported p values are deliberately off for their statistic) and the output is the tool's genuine recomputation (4 statistics: 2 consistent, 2 inconsistent, each with the reported value, the recomputed p=0.0500 / 0.0406, the exact character range and the evidence id) plus the Markdown/SARIF report from the same turn. The session is a fixture built from the real tool output and loaded by the host, not a mockup.</sub>
 
 # dsh-statcheck
 
-当前版本 `0.1.9`。
+当前版本 `0.1.11`。
 
 **Recompute the statistics a manuscript reports — and flag the ones that do not add up.**
 
@@ -36,6 +35,8 @@
 </picture>
 
 *Structure: parse → recompute → judge; `findings[]` and `summary` are the two outputs, and `stat_report` renders them as Markdown and SARIF 2.1.0. The token labels inside the diagram are the real tool, check and issue names, so the same picture serves all five languages.*
+
+The README hero is now a **real tool-result-card screenshot**, `docs/assets/dsh-statcheck-tool-card-2026-12-13.png`: `stat_check` was run for real on a results paragraph constructed from the README's documented APA report forms (one t / F / r / χ² each; two of the reported p values are deliberately off for their statistic) (locally executing `tool.execute()` + `tool.output.render()`; the input is the smallest legal input constructed from the tool schema (flagged `input_constructed: true`) and its construction is recorded in the neighbouring `capture.json`); its output was turned by `make-session.mjs` into a host-validated v4 session fixture, rendered by the DSH dsh-v0.3.0-rc.1 Web UI in an isolated `DSH_HOME`, and captured with Playwright (2026-12-13; capture pipeline: [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md)). The generated older hero, flow and demo images stay in `docs/assets/` for external links and remain illustrative mockups.
 
 ## What it does not do
 

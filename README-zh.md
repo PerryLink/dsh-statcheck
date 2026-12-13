@@ -1,9 +1,8 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-statcheck/main/docs/assets/dsh-statcheck-hero-zh-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-statcheck/main/docs/assets/dsh-statcheck-hero-zh-light.webp" width="100%" alt="dsh-statcheck 配图：稿件里报告 t(28) = 2.048，p = .010，重算 p 为 .0500，因此判为 inconsistent；同一段里 F(2, 27) = 3.354，p = .050 判为 consistent；右侧是精确字符区间与 REP v1 证据编号">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-statcheck/main/docs/assets/dsh-statcheck-tool-card-2026-12-13.png" width="100%" alt="dsh-statcheck 真实工具结果卡片：DeepSeek Harness Web UI 中 stat_check 工具调用展开后的输入参数与工具真实返回的复算结果（4 个统计量：2 consistent、2 inconsistent，逐条给出报告值、复算 p=0.0500 / 0.0406、精确字符区间与 evidence id）以及同轮生成的 Markdown/SARIF 报告">
+
+<sub>真实截图（2026-12-13，DSH <code>dsh-v0.3.0-rc.1</code>）：Web UI 对 <code>stat_check</code> 工具结果的真实渲染——输入为按 README 的 APA 报告格式构造的结果段（t / F / r / χ² 各一条，其中两条的 p 值故意与统计量不符），输出是工具真实返回的复算结果（4 个统计量：2 consistent、2 inconsistent，逐条给出报告值、复算 p=0.0500 / 0.0406、精确字符区间与 evidence id）以及同轮生成的 Markdown/SARIF 报告。会话由真实工具输出构造成 fixture 再交给宿主读取并渲染，非示意图。</sub>
 
 # dsh-statcheck
 
@@ -34,6 +33,8 @@
 </picture>
 
 *结构：解析 → 重算 → 判定；`findings[]` 与 `summary` 是两条输出，`stat_report` 把它们渲染成 Markdown 与 SARIF 2.1.0。图内只有工具名、检查名与 issue code，五语共用同一张结构图。*
+
+README 的 hero 已换成**真实工具结果截图** `docs/assets/dsh-statcheck-tool-card-2026-12-13.png`：`stat_check` 在按 README 的 APA 报告格式构造的结果段（t / F / r / χ² 各一条，其中两条的 p 值故意与统计量不符）上真实运行（本地执行 `tool.execute()` + `tool.output.render()`；输入是按工具 schema 构造的最小合法输入（`input_constructed: true`），构造说明记在同目录 `capture.json`），其输出经 `make-session.mjs` 构造成宿主校验通过的 v4 会话 fixture，再由隔离 `DSH_HOME` 中的 DSH dsh-v0.3.0-rc.1 Web UI 渲染并用 Playwright 截图（2026-12-13；采集管线见 [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md)）。程序生成的旧 hero、流程图与演示图保留在 `docs/assets/` 供外链使用，均为示意图。
 
 ## 它不做什么
 

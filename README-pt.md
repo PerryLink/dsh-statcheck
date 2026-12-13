@@ -1,9 +1,8 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-statcheck/main/docs/assets/dsh-statcheck-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-statcheck/main/docs/assets/dsh-statcheck-hero-en-light.webp" width="100%" alt="dsh-statcheck: uma frase de manuscrito que relata t(28) = 2.048 com p = .010, onde o p recalculado é .0500 e o achado é inconsistente; F(2, 27) = 3.354 com p = .050 é consistente; à direita aparecem os intervalos de caracteres exatos e o id de evidência REP v1">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-statcheck/main/docs/assets/dsh-statcheck-tool-card-2026-12-13.png" width="100%" alt="Cartão real do resultado de dsh-statcheck: a chamada stat_check expandida na interface web do DeepSeek Harness, com os argumentos de entrada e a recomputação real (4 estatísticas: 2 consistent, 2 inconsistent, cada uma com o valor reportado, o p recalculado 0.0500 / 0.0406, o intervalo exato de caracteres e o id de evidência) e o relatório Markdown/SARIF do mesmo turno">
+
+<sub>Captura real (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): renderização da interface web do resultado de <code>stat_check</code> — a entrada é um parágrafo de resultados construído a partir das formas APA documentadas no README (uma t / F / r / χ² cada; dois p reportados estão deliberadamente desajustados) e a saída é recomputação real (4 estatísticas: 2 consistent, 2 inconsistent, cada uma com o valor reportado, o p recalculado 0.0500 / 0.0406, o intervalo exato de caracteres e o id de evidência) e o relatório Markdown/SARIF do mesmo turno. A sessão é um fixture construído a partir da saída real da ferramenta e carregado pelo host, não um mockup.</sub>
 
 # dsh-statcheck
 
@@ -34,6 +33,8 @@
 </picture>
 
 *Estrutura: analisar → recalcular → julgar; `findings[]` e `summary` são as duas saídas, e `stat_report` as renderiza como Markdown e SARIF 2.1.0. Os rótulos de token dentro do diagrama são os nomes reais de ferramentas, verificações e ocorrências, então a mesma imagem serve aos cinco idiomas.*
+
+O hero do README é agora uma **captura real do cartão de resultado da ferramenta**, `docs/assets/dsh-statcheck-tool-card-2026-12-13.png`: `stat_check` foi executada de verdade sobre um parágrafo de resultados construído a partir das formas APA documentadas no README (uma t / F / r / χ² cada; dois p reportados estão deliberadamente desajustados) (execução local de `tool.execute()` + `tool.output.render()`; as entradas e respostas dos fornecedores vêm de fixtures do repositório ou recursos incluídos, e a construção da entrada está registada no `capture.json` ao lado); a sua saída foi transformada por `make-session.mjs` numa sessão fixture v4 validada pelo host, renderizada pela interface web do DSH dsh-v0.3.0-rc.1 num `DSH_HOME` isolado e capturada com Playwright (2026-12-13; pipeline de captura: [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md)). Os banners hero antigos gerados, o diagrama de fluxo e as imagens de demonstração permanecem em `docs/assets/` para ligações externas e continuam a ser mockups ilustrativos.
 
 ## O que não faz
 

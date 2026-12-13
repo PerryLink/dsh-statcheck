@@ -1,9 +1,8 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-statcheck/main/docs/assets/dsh-statcheck-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-statcheck/main/docs/assets/dsh-statcheck-hero-en-light.webp" width="100%" alt="dsh-statcheck: एक पांडुलिपि का वाक्य जो t(28) = 2.048 को p = .010 पर बताता है, जहाँ दोबारा गणना किया गया p = .0500 है और निष्कर्ष inconsistent है; F(2, 27) = 3.354 p = .050 पर consistent है; दाईं ओर सटीक अक्षर-सीमाएँ और REP v1 साक्ष्य आईडी दिखाई देती है">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-statcheck/main/docs/assets/dsh-statcheck-tool-card-2026-12-13.png" width="100%" alt="dsh-statcheck का वास्तविक टूल-परिणाम कार्ड: DeepSeek Harness Web UI में stat_check कॉल खुला हुआ, उसके इनपुट आर्ग्युमेंट और वास्तविक पुनर्गणना (4 सांख्यिकी: 2 consistent, 2 inconsistent, प्रत्येक के साथ रिपोर्ट किया मान, पुनर्गणना p=0.0500 / 0.0406, सटीक अक्षर-सीमा और एविडेंस id) तथा उसी टर्न की Markdown/SARIF रिपोर्ट">
+
+<sub>वास्तविक स्क्रीनशॉट (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): <code>stat_check</code> टूल-परिणाम का Web UI रेंडर — इनपुट README की प्रलेखित APA रिपोर्ट रूपों से बना परिणाम पैराग्राफ (t / F / r / χ² में से एक-एक; दो रिपोर्ट किए गए p जान-बूझकर उनके सांख्यिकी से मेल नहीं खाते) है और आउटपुट वास्तविक पुनर्गणना (4 सांख्यिकी: 2 consistent, 2 inconsistent, प्रत्येक के साथ रिपोर्ट किया मान, पुनर्गणना p=0.0500 / 0.0406, सटीक अक्षर-सीमा और एविडेंस id) तथा उसी टर्न की Markdown/SARIF रिपोर्ट। सत्र वास्तविक टूल-आउटपुट से बनाए fixture से लोड हुआ, कोई mockup नहीं।</sub>
 
 # dsh-statcheck
 
@@ -34,6 +33,8 @@
 </picture>
 
 *संरचना: पढ़ना → दोबारा गिनना → आँकना; `findings[]` और `summary` दो आउटपुट हैं, और `stat_report` उन्हें Markdown तथा SARIF 2.1.0 में प्रस्तुत करता है। आरेख के टोकन लेबल असली टूल, जाँच और issue नाम हैं, इसलिए वही चित्र पाँचों भाषाओं के लिए काम करता है।*
+
+README का hero अब **वास्तविक टूल-परिणाम स्क्रीनशॉट** है, `docs/assets/dsh-statcheck-tool-card-2026-12-13.png`: `stat_check` README की प्रलेखित APA रिपोर्ट रूपों से बना परिणाम पैराग्राफ (t / F / r / χ² में से एक-एक; दो रिपोर्ट किए गए p जान-बूझकर उनके सांख्यिकी से मेल नहीं खाते) पर वास्तव में चलाया गया (स्थानीय रूप से `tool.execute()` + `tool.output.render()`; इनपुट और provider उत्तर रिपॉज़िटरी के टेस्ट fixtures या बंडल संसाधनों से हैं, और इनपुट निर्माण पास के `capture.json` में दर्ज है); इसका आउटपुट `make-session.mjs` से होस्ट द्वारा सत्यापित v4 सत्र fixture बनाया गया, अलग `DSH_HOME` में DSH dsh-v0.3.0-rc.1 Web UI ने उसे रेंडर किया और Playwright से स्क्रीनशॉट लिया गया (2026-12-13; कैप्चर पाइपलाइन: [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md))। पुराने प्रोग्रामेटिक hero, फ़्लो डायग्राम और डेमो चित्र बाहरी लिंक के लिए `docs/assets/` में बने रहते हैं और इलस्ट्रेटिव mockups ही हैं।
 
 ## यह क्या नहीं करता
 
