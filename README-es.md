@@ -6,6 +6,8 @@
 
 # dsh-statcheck
 
+Versión actual `0.1.11`.
+
 **Recalcula las estadísticas que reporta un manuscrito — y marca las que no cuadran.**
 
 *Es aritmética, no acusación: cada hallazgo muestra la estadística reportada, el valor p que realmente implica y los caracteres exactos de los que proviene.*
