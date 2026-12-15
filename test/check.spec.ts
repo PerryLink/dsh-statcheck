@@ -85,6 +85,15 @@ describe('judging', () => {
     expect(one('t(28) = 2.500, p = .019, 95% CI [0.05, 0.85]').finding.status).toBe('consistent')
   })
 
+  it('accepts uppercase P and Unicode minus signs in a CI', () => {
+    const uppercase = one('F(1, 38) = 4.10, P = .049').finding
+    expect(uppercase.status).not.toBe('unparsed')
+    expect(uppercase.reported.p).toBe('.049')
+    const unicode = one('t(28) = 2.500, p = .019, 95% CI [−0.05, 0.85]').finding
+    expect(unicode.reported.ci).toEqual([-0.05, 0.85])
+    expect(unicode.issue).toBe('ci')
+  })
+
   it('rejects an impossible df', () => {
     const { finding } = one('t(0) = 2.048, p = .050')
     expect(finding.status).toBe('inconsistent')

@@ -130,4 +130,10 @@ describe('tool interfaces', () => {
     expect(value.markdown).toContain('n/a')
     expect(value.sarif.runs[0]?.results[0]?.properties.recomputedP).toBeNull()
   })
+
+  it('stat_report rejects malformed findings instead of throwing', async () => {
+    const value = (await makeStatReportTool().execute({ findings: [{}] }, EXEC)) as { ok: false; error: { code: string } }
+    expect(value.ok).toBe(false)
+    expect(value.error.code).toBe('INVALID_INPUT')
+  })
 })

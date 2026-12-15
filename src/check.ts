@@ -67,8 +67,8 @@ interface Candidate {
   readonly text: string
 }
 
-const P_PATTERN = /\bp\s*(<|>|=|≤|≥)\s*(\.\d+|\d+\.?\d*)/u
-const CI_PATTERN = /(?:9[05]%\s*)?(?:CI|confidence interval)\s*[:=]?\s*\[?\s*(-?\d+(?:\.\d+)?)\s*,\s*(-?\d+(?:\.\d+)?)/iu
+const P_PATTERN = /\bp\s*(<|>|=|≤|≥)\s*(\.\d+|\d+\.?\d*)/iu
+const CI_PATTERN = /(?:9[05]%\s*)?(?:CI|confidence interval)\s*[:=]?\s*\[?\s*([-−]?\d+(?:\.\d+)?)\s*,\s*([-−]?\d+(?:\.\d+)?)/iu
 const WINDOW = 120
 
 /** Thrown for an impossible recomputation request (bad df/statistic). */
@@ -266,7 +266,7 @@ export function analyzeText(text: string, options: { maxFindings?: number } = {}
     const pKind = pMatch[1] === '<' || pMatch[1] === '≤' ? 'less' : pMatch[1] === '>' || pMatch[1] === '≥' ? 'greater' : 'equal'
     const pRaw = pMatch[2]!
     const judgment = judgeP({ pRaw, pKind, recomputed })
-    const ci = ciMatch === null ? undefined : ([Number(ciMatch[1]), Number(ciMatch[2])] as const)
+    const ci = ciMatch === null ? undefined : ([Number(ciMatch[1]!.replace('−', '-')), Number(ciMatch[2]!.replace('−', '-'))] as const)
     let status = judgment.status
     let issue = judgment.issue
     let detail = judgment.detail

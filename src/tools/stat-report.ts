@@ -9,6 +9,23 @@ import { findingsToMarkdown, findingsToSarif } from '../report.ts'
 import { VERSION } from '../version.ts'
 import { ERROR_SCHEMA, SUMMARY_SCHEMA } from './shared.ts'
 
+/** True when a value looks like one finding emitted by stat_check. */
+function isFinding(value: unknown): boolean {
+  if (typeof value !== 'object' || value === null) return false
+  const finding = value as Record<string, unknown>
+  return typeof finding.findingId === 'string'
+    && typeof finding.statistic === 'string'
+    && typeof finding.text === 'string'
+    && typeof finding.charStart === 'number'
+    && typeof finding.charEnd === 'number'
+    && typeof finding.status === 'string'
+    && typeof finding.detail === 'string'
+    && typeof finding.severity === 'string'
+    && Array.isArray(finding.df)
+    && typeof finding.reported === 'object' && finding.reported !== null
+    && typeof finding.recomputed === 'object' && finding.recomputed !== null
+}
+
 const OUTPUT_SCHEMA = {
   type: 'object',
   additionalProperties: false,
@@ -49,7 +66,10 @@ export function makeStatReportTool() {
     },
     async execute(args: unknown) {
       const request = args as { findings?: StatFinding[]; text?: string }
-      const findings = Array.isArray(request.findings) ? request.findings : []
+      if (!Array.isArray(request.findings) || !request.findings.every(isFinding)) {
+        return { ok: false as const, error: { code: 'INVALID_INPUT', message: 'findings must be the array returned by stat_check' } }
+      }
+      const findings = request.findings
       const text = typeof request.text === 'string' ? request.text : undefined
       const summary = {
         total: findings.length,
