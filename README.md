@@ -6,7 +6,7 @@
 
 # dsh-statcheck
 
-Current version `0.1.13`.
+Current version `0.1.14`.
 
 **Recompute the statistics a manuscript reports — and flag the ones that do not add up.**
 
