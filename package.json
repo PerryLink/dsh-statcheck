@@ -1,7 +1,7 @@
 {
   "name": "dsh-statcheck",
   "version": "0.1.14",
-  "description": "Recompute the statistics reported in a manuscript and flag self-inconsistent p values for DeepSeek Harness: APA-style t/F/chi-square/r/z parsing, two-tailed and upper-tail p values from zero-dependency distributions, CI-versus-p checks, exact character locators, Markdown and SARIF 2.1.0 output, and a REP v1 evidence record. Arithmetic, not accusation.",
+  "description": "Recompute manuscript statistics and flag self-inconsistent p values for DeepSeek Harness: APA t/F/chi-square/r/z parsing, zero-dependency p-value checks, CI-vs-p verification, exact locators, Markdown/SARIF output, and REP v1 records. Arithmetic, not accusation.",
   "author": "PerryLink contributors",
   "repository": {
     "type": "git",
@@ -57,8 +57,8 @@
     "rep-v1"
   ],
   "engines": {
-    "node": "^22.19.0 || >=24.9.0",
-    "dsh": ">=0.2.1-0 <0.4.0-0 || >=0.2.2-0 <0.4.0-0 || >=0.2.3-0 <0.4.0-0"
+    "node": ">=24.9.0 <25",
+    "dsh": ">=0.3.0-rc.4 <0.4.0-0"
   },
   "packageManager": "pnpm@12.16.1",
   "peerDependencies": {
@@ -73,7 +73,7 @@
     "@deepseek-ai/dsh-tools": "0.3.0-rc.4",
     "@deepseek-ai/schemastery": "3.20.1",
     "@perrylink/dsh-research-core": "file:../dsh-research-core",
-    "@types/node": "^22.20.5",
+    "@types/node": "^24.0.0",
     "typescript": "^5.9.0",
     "vitest": "^3.2.0"
   },

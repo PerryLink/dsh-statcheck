@@ -3,7 +3,7 @@
 # Every key below is a Config field (Schemastery schema); invalid values fail
 # the profile load loudly. Analysis is local and deterministic — no network.
 - insert:
-    - id: dsh-statcheck
+    - id: perrylink-statcheck
       name: dsh-statcheck
       config:
         # Master switch. On by default; `false` mounts no tools at all.
