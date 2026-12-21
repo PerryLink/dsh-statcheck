@@ -6,7 +6,7 @@
 
 # dsh-statcheck
 
-Versão atual `0.1.14`.
+Versão atual `0.1.15`.
 
 **Recalcula as estatísticas que um manuscrito relata — e sinaliza as que não fecham.**
 

@@ -1,6 +1,6 @@
 {
   "name": "dsh-statcheck",
-  "version": "0.1.14",
+  "version": "0.1.15",
   "description": "Recompute manuscript statistics and flag self-inconsistent p values for DeepSeek Harness: APA t/F/chi-square/r/z parsing, zero-dependency p-value checks, CI-vs-p verification, exact locators, Markdown/SARIF output, and REP v1 records. Arithmetic, not accusation.",
   "author": "PerryLink contributors",
   "repository": {
