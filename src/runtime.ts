@@ -23,7 +23,7 @@ import {
   type Evidence,
   type ResearchRecord,
   type Snapshot,
-} from '@perrylink/dsh-research-core'
+} from 'dsh-research-core'
 import { analyzeText, recomputeP, judgeP, StatInputError, type StatFinding, type StatisticKind, type StatSummary } from './check.ts'
 import type { ResolvedConfig } from './config.ts'
 import { VERSION } from './version.ts'

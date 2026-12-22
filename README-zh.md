@@ -6,7 +6,7 @@
 
 # dsh-statcheck
 
-当前版本 `0.1.15`。
+当前版本 `0.1.16`。
 
 **重算稿件报告的统计数据 —— 并把对不上的那些标出来。**
 
@@ -52,11 +52,11 @@ README 的 hero 已换成**真实工具结果截图** `docs/assets/dsh-statcheck
 |---|---|
 | DeepSeek Harness | **`dsh-v0.3.0-rc.4`**（2026-12-18 实测）；peer 区间 `>=0.1.2-rc.1 <0.2.0 \|\| >=0.1.5-alpha.1 <0.2.0 \|\| >=0.1.6-0 <0.2.0 \|\| >=0.1.7-0 <0.2.0 \|\| >=0.2.0-0 <0.4.0-0 \|\| >=0.2.1-0 <0.4.0-0 \|\| >=0.2.2-0 <0.4.0-0 \|\| >=0.2.3-0 <0.4.0-0 \|\| >=0.3.0-0 <0.4.0-0` |
 | Node | `^22.19.0 \|\| >=24.9.0`（实测 `24.22.1`），仅 ESM |
-| Peer | `@perrylink/dsh-research-core ^0.1.0`、`@deepseek-ai/cordis ^4.0.5-alpha.1 \|\| ~4.2.0-alpha.3`、`@deepseek-ai/dsh-tools`、`@deepseek-ai/schemastery ^3.18.5-alpha.1 \|\| ~3.20.0-alpha.3` |
+| Peer | `dsh-research-core ^0.1.0`、`@deepseek-ai/cordis ^4.0.5-alpha.1 \|\| ~4.2.0-alpha.3`、`@deepseek-ai/dsh-tools`、`@deepseek-ai/schemastery ^3.18.5-alpha.1 \|\| ~3.20.0-alpha.3` |
 | 运行时依赖 | **零** |
 
 ```sh
-dsh plugin --profile <name> add @perrylink/dsh-research-core dsh-statcheck
+dsh plugin --profile <name> add dsh-research-core dsh-statcheck
 dsh --profile <name> --dump-config | grep dsh-statcheck
 dsh plugin --profile <name> remove dsh-statcheck
 ```

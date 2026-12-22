@@ -11,7 +11,7 @@
  * @module dsh-statcheck/check
  */
 
-import { stableId } from '@perrylink/dsh-research-core'
+import { stableId } from 'dsh-research-core'
 import { chiSquareUpperP, fUpperP, rTwoTailedP, tTwoTailedP, zTwoTailedP } from './math.ts'
 
 /** Supported statistic families. */
