@@ -1,6 +1,6 @@
 {
   "name": "dsh-statcheck",
-  "version": "0.1.16",
+  "version": "0.1.17",
   "description": "Local manuscript statistical consistency checker for DeepSeek Harness: parses APA t/F/chi-square/r/z reports, recomputes p-values with zero-dependency distributions, checks CI-vs-p agreement, and outputs exact locators, Markdown, SARIF 2.1.0, and REP v1 records.",
   "author": "PerryLink contributors",
   "repository": {
