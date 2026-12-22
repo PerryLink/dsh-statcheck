@@ -1,30 +1,9 @@
 [
   {
-    "path": "docs/assets/dsh-statcheck-hero-en-light.webp",
-    "kind": "hero",
-    "alt": "dsh-statcheck generated hero banner (English, light)",
-    "caption": "Illustrative mockup: generated hero banner retained for external links; the README hero is now the real tool-result-card screenshot.",
-    "illustrative": true
-  },
-  {
-    "path": "docs/assets/dsh-statcheck-hero-zh-light.webp",
-    "kind": "hero",
-    "alt": "dsh-statcheck generated hero banner (Chinese, light)",
-    "caption": "Illustrative mockup: generated hero banner retained for external links; the README hero is now the real tool-result-card screenshot.",
-    "illustrative": true
-  },
-  {
-    "path": "docs/assets/dsh-statcheck-demo.gif",
-    "kind": "demo",
-    "alt": "Animated dsh-statcheck terminal session",
-    "caption": "Illustrative mockup: generated demo frames retained for external links.",
-    "illustrative": true
-  },
-  {
     "path": "docs/assets/dsh-statcheck-tool-card-2026-12-13.png",
     "kind": "tool-result-card",
-    "alt": "dsh-statcheck real tool-result card: the stat_check call expanded in the DeepSeek Harness Web UI, showing its input arguments and the tool's genuine the real recomputation (4 statistics: 2 consistent, 2 inconsistent, each with the reported value, the recomputed p=0.0500 / 0.0406, the exact character range and the evidence id) plus the Markdown/SARIF report from the same turn",
-    "caption": "Real screenshot (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): the Web UI rendering of the <code>stat_check</code> tool result \u2014 the input is a results paragraph constructed from the README's documented APA report forms (one t / F / r / \u03c7\u00b2 each; two of the reported p values are deliberately off for their statistic) and the output is the tool's genuine the real recomputation (4 statistics: 2 consistent, 2 inconsistent, each with the reported value, the recomputed p=0.0500 / 0.0406, the exact character range and the evidence id) plus the Markdown/SARIF report from the same turn. The session is a fixture built from the real tool output and loaded by the host, not a mockup.",
+    "alt": "dsh-statcheck real tool-result card: the stat_check call expanded in the DeepSeek Harness Web UI, showing recomputed p-values and exact character ranges",
+    "caption": "Real screenshot (2026-12-13, DSH dsh-v0.3.0-rc.1): the Web UI rendering of the stat_check tool result — 4 APA statistics checked (2 consistent, 2 inconsistent with recomputed p=0.0500 / 0.0406 and exact character ranges).",
     "real": true,
     "input_constructed": true,
     "dsh_version": "dsh-v0.3.0-rc.1",

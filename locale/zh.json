@@ -1,6 +1,7 @@
 {
   "meta": {
-    "title": "统计复算",
-    "description": "重算稿件报告的统计数据——并把对不上的那些标出来。这是算术，不是指控：每条 finding 都给出报告的统计量、它实际蕴含的 p 值，以及精确字符位置。"
+    "title": "统计一致性核验",
+    "description": "面向 DeepSeek Harness 的本地手稿统计一致性核验插件：解析 APA 风格 t/F/χ²/r/z 统计报告，重算 p 值并核查置信区间一致性，输出精确字符定位、Markdown、SARIF 与 REP 记录。",
+    "detail": "提供 stat_check、stat_recompute 与 stat_report 三个零依赖工具，依据公开舍入规则核验报告统计量与 p 值及 95% 置信区间的一致性，并生成可追溯的 REP v1 证据记录。"
   }
 }
