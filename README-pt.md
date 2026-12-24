@@ -9,7 +9,7 @@
 ![dsh-statcheck tool-result card in DeepSeek Harness Web UI](docs/assets/dsh-statcheck-tool-card-2026-12-13.png)
 
 <!-- automd:compat -->
-DSH `>=0.3.0-rc.4 <0.4.0-0` · Node `^22.19.0 || >=24.9.0` · Apache-2.0 · Zero dependências de execução
+DSH `>=0.4.0-alpha.1 <0.5.0-0` · Node `^22.19.0 || >=24.9.0` · Apache-2.0 · Zero dependências de execução
 <!-- /automd:compat -->
 
 <!-- automd:npm-downloads -->
@@ -75,7 +75,7 @@ As opções configuráveis incluem `enabled` (`true`), `root` (`.statcheck`), `w
 
 ## Compatibilidade
 
-- **DeepSeek Harness**: `>=0.3.0-rc.4 <0.4.0-0`
+- **DeepSeek Harness**: `>=0.4.0-alpha.1 <0.5.0-0`
 - **Node.js**: `^22.19.0 || >=24.9.0`
 - **Dependências peer**: `dsh-research-core ^0.1.0`, `@deepseek-ai/cordis`, `@deepseek-ai/schemastery`
 - **Dependências de execução**: Nenhuma (zero dependências)
