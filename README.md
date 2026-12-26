@@ -39,7 +39,7 @@ plugins:
     persist: true
 ```
 
-Run `stat_check` on manuscript text or a workspace file, `stat_recompute` on an individual test statistic, and `stat_report` to export Markdown or SARIF 2.1.0 output.
+Run `stat_check` on manuscript text or a workspace file, `stat_recompute` on an individual test statistic, and `stat_report` to export Markdown or SARIF 2.1.0 output — for example, ask in chat: *"Run `stat_check` on `t(48) = 2.15, p = .012` to verify whether the reported p-value is consistent."*
 
 ## Core Capabilities
 
