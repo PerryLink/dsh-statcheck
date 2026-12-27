@@ -2,7 +2,7 @@
 
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE) [![Node](https://img.shields.io/badge/node-%5E22.19.0%20%7C%7C%20%3E%3D24.9.0-brightgreen.svg)]() [![DSH plugin](https://img.shields.io/badge/dsh--plugin-✅-green)](https://github.com/topics/dsh-plugin)
 
-[English](README.md) | [简体中文](README-zh.md) | [Español](README-es.md) | Português | [हिन्दी](README-hi.md)
+[English](README-en.md) | [简体中文](README-zh.md) | [Español](README-es.md) | Português | [हिन्दी](README-hi.md)
 
 **Recalcule valores p a partir de estatísticas t, F, χ², r e z reportadas em formato APA, sinalize inconsistências de arredondamento ou decisão e emita evidências REP além de relatórios SARIF 2.1.0.**
 

@@ -2,7 +2,7 @@
 
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE) [![Node](https://img.shields.io/badge/node-%5E22.19.0%20%7C%7C%20%3E%3D24.9.0-brightgreen.svg)]() [![DSH plugin](https://img.shields.io/badge/dsh--plugin-✅-green)](https://github.com/topics/dsh-plugin)
 
-[English](README.md) | [简体中文](README-zh.md) | [Español](README-es.md) | [Português](README-pt.md) | हिन्दी
+[English](README-en.md) | [简体中文](README-zh.md) | [Español](README-es.md) | [Português](README-pt.md) | हिन्दी
 
 **APA-शैली में रिपोर्ट किए गए t, F, χ², r, और z सांख्यिकी से p-मानों की पुनः गणना करें, राउंडिंग या निर्णय विसंगतियों को फ़्लैग करें, और REP साक्ष्य के साथ SARIF 2.1.0 रिपोर्ट उत्सर्जित करें।**
 
