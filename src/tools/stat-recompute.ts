@@ -36,6 +36,7 @@ export function makeStatRecomputeTool(runtime: StatcheckRuntime) {
       '',
       'This is arithmetic, not inference: it does not re-analyse data and cannot tell whether the reported statistic itself is appropriate.',
     ].join('\n'),
+    isConcurrencySafe: () => true,
     parameters: {
       statistic: { type: 'string', enum: ['t', 'F', 'chi2', 'r', 'z'], description: 'Statistic family.' },
       value: { type: 'number', required: true, description: 'The reported statistic.' },
@@ -54,7 +55,8 @@ export function makeStatRecomputeTool(runtime: StatcheckRuntime) {
         return [{ type: 'text', text: lines.join('\n') }]
       },
     },
-    async execute(args: unknown) {
+    async execute(args: unknown, exec?: { signal?: AbortSignal }) {
+      if (exec?.signal?.aborted) return { ok: false as const, error: { code: 'ABORTED', message: 'stat_recompute aborted' } }
       const request = args as { statistic: 't' | 'F' | 'chi2' | 'r' | 'z'; value: number; df?: number[]; p?: string }
       try {
         const result = runtime.recompute({

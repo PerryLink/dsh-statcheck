@@ -52,6 +52,7 @@ export function makeStatReportTool() {
       '',
       'The report says explicitly that a finding means "the reported p does not follow from the reported statistic" — not misconduct.',
     ].join('\n'),
+    isConcurrencySafe: () => true,
     parameters: {
       findings: { type: 'array', items: { type: 'json' }, required: true, description: 'Findings from stat_check.' },
       text: { type: 'string', description: 'Original manuscript text; when provided, SARIF line/column are mapped from each finding charStart.' },
@@ -64,7 +65,8 @@ export function makeStatReportTool() {
         return [{ type: 'text', text: result.markdown }]
       },
     },
-    async execute(args: unknown) {
+    async execute(args: unknown, exec?: { signal?: AbortSignal }) {
+      if (exec?.signal?.aborted) return { ok: false as const, error: { code: 'ABORTED', message: 'stat_report aborted' } }
       const request = args as { findings?: StatFinding[]; text?: string }
       if (!Array.isArray(request.findings) || !request.findings.every(isFinding)) {
         return { ok: false as const, error: { code: 'INVALID_INPUT', message: 'findings must be the array returned by stat_check' } }

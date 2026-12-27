@@ -1,0 +1,73 @@
+# dsh-statcheck
+
+[![npm version](https://img.shields.io/npm/v/dsh-statcheck?style=flat-square&labelColor=2B3245&color=CB3837)](https://www.npmjs.com/package/dsh-statcheck)
+[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-3366CC?style=flat-square&labelColor=2B3245)](LICENSE)
+[![dshfind downloads](https://dshfind.com/api/badge/PerryLink/dsh-statcheck?metric=downloads)](https://dshfind.com/plugins/PerryLink/dsh-statcheck?ref=badge)
+
+[简体中文](README.md) · [English](README-en.md) · [Español](README-es.md) · [Português](README-pt.md) · [हिन्दी](README-hi.md)
+
+**Local manuscript statistical consistency checker for DeepSeek Harness: parses APA t/F/chi-square/r/z reports, recomputes p-values with zero-dependency distributions, checks CI-vs-p agreement, and outputs exact locators, Markdown, SARIF 2.1.0, and REP v1 records.**
+
+<!-- automd:compat -->
+> Compatibility: DSH `>=0.3.0-rc.4 <0.4.0-0 || >=0.4.0-alpha.1 <0.5.0-0` · Node `>=24.9.0 <25` · License `Apache-2.0`
+<!-- /automd:compat -->
+
+> Community plugin maintained by PerryLink (not affiliated with DeepSeek).
+
+## Quick Start
+
+1. Install in your DSH profile:
+
+```bash
+dsh plugin --profile <name> add dsh-statcheck
+```
+
+2. Verify the plugin is mounted:
+
+```bash
+# macOS / Linux
+dsh --profile <name> --dump-config | grep -A4 'perrylink-statcheck'
+# Windows PowerShell
+dsh --profile <name> --dump-config | Select-String 'perrylink-statcheck' -Context 0,4
+```
+
+3. Uninstall anytime:
+
+```bash
+dsh plugin --profile <name> remove dsh-statcheck
+```
+
+### Try this first after install
+
+> Use dsh-statcheck to run a quick dry-run check on my current workspace and summarize the results.
+
+### Install from DSH Desktop Marketplace
+
+Browse all PerryLink plugins inside DSH Desktop: **Marketplace -> Sources -> Add Source -> paste** `https://perrylink-dsh-catalog.perrylink.workers.dev/catalog-source.json` **-> Select**. Installation still goes through npm identity verification and your confirmation.
+
+## Tools & Capabilities
+
+| Tool | Permission / Risk | Purpose |
+| --- | --- | --- |
+| `stat_check` | Scan text for APA `t`, `F`, `χ²`, `r`, `z` reports and verify p-values / 95% CIs | Findings with exact character ranges, inconsistency flags, REP v1 evidence |
+| `stat_recompute` | Recompute exact p-value for a single test statistic | Two-tailed (`t`/`r`/`z`) or upper-tail (`F`/`χ²`) p-value |
+| `stat_report` | Format statistical audit findings for review or CI | Markdown summary table + SARIF 2.1.0 report |
+
+## Permissions & Security Boundary
+
+- **Declared Capabilities**: `tools:register`
+- **Local-First Execution**: Runs inside your local DeepSeek Harness runtime with zero telemetry sent to PerryLink.
+- **Compatibility**: DeepSeek Harness `>=0.3.0-rc.4 <0.4.0-0 || >=0.4.0-alpha.1 <0.5.0-0`, Node.js `>=24.9.0 <25`.
+
+## Development & License
+
+```bash
+pnpm install
+pnpm test
+```
+
+Released under the Apache-2.0 License.
+
+## DSH Compatibility
+
+- Verified compatible with **DeepSeek Harness `0.4.0-rc.1`** (Cordis 4.x lifecycle & plugin contract, `engines.dsh`: `>=0.3.0-rc.4 <0.4.0-0 || >=0.4.0-alpha.1 <0.5.0-0`).
