@@ -15,6 +15,7 @@ import { StatcheckRuntime, type EvidencePort } from './runtime.ts'
 import { makeStatCheckTool } from './tools/stat-check.ts'
 import { makeStatRecomputeTool } from './tools/stat-recompute.ts'
 import { makeStatReportTool } from './tools/stat-report.ts'
+import { isFiberLive } from '@perrylink/dsh-core/runtime/lifecycle'
 
 /** Cordis plugin name. */
 export const name = 'statcheck'
@@ -58,8 +59,8 @@ export { makeStatReportTool } from './tools/stat-report.ts'
  * @param config - raw plugin config.
  */
 export function apply(ctx: Context, config: ConfigShape): void {
+  if (!isFiberLive(ctx)) return
   const fiber = (ctx as { fiber?: { isDisposed?: boolean; signal?: AbortSignal } }).fiber
-  if (fiber?.isDisposed || fiber?.signal?.aborted) return
   const resolved = resolveConfig(config)
   const logger = ctx.logger('statcheck')
   if (!resolved.enabled) {
