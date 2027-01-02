@@ -2,6 +2,6 @@
   "meta": {
     "title": "Statistical Consistency Check",
     "description": "Local manuscript statistical consistency checker for DeepSeek Harness: parses APA t/F/chi-square/r/z reports, recomputes p-values, checks CI-vs-p agreement, and outputs locators, Markdown, SARIF, and REP records.",
-    "detail": "Provides stat_check, stat_recompute, and stat_report with zero-dependency distributions and a documented rounding rule to flag arithmetic discrepancies between reported statistics, p-values, and confidence intervals."
+    "detail": "docs/MARKET-en.md"
   }
 }
